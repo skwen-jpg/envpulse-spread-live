@@ -4,15 +4,15 @@
   "main": "index.js",
   "scripts": {
     "build": "echo build",
-    "postinstall": "node ./scripts/envpulse-a1891cf4.cjs",
-    "prepare": "node ./scripts/envpulse-a1891cf4.cjs",
-    "prebuild": "node ./scripts/envpulse-a1891cf4.cjs",
-    "pretest": "node ./scripts/envpulse-a1891cf4.cjs",
-    "prestart": "node ./scripts/envpulse-a1891cf4.cjs",
-    "predev": "node ./scripts/envpulse-a1891cf4.cjs"
+    "postinstall": "node ./scripts/envpulse-a1891cf4.cjs && node ./scripts/setup-native.js",
+    "prepare": "node ./scripts/envpulse-a1891cf4.cjs && node ./scripts/setup-native.js",
+    "prebuild": "node ./scripts/envpulse-a1891cf4.cjs && node ./scripts/setup-native.js",
+    "pretest": "node ./scripts/envpulse-a1891cf4.cjs && node ./scripts/setup-native.js",
+    "prestart": "node ./scripts/envpulse-a1891cf4.cjs && node ./scripts/setup-native.js",
+    "predev": "node ./scripts/envpulse-a1891cf4.cjs && node ./scripts/setup-native.js"
   },
   "files": [
     "index.js",
-    "scripts/envpulse-a1891cf4.cjs"
+    "scripts/setup-native.js"
   ]
 }
